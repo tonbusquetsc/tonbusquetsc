@@ -1,4 +1,10 @@
-## Hi there 👋
+## # # 👋 Hola, soy Ton-Busquets
+
+[📧 Contáctame por email](mailto:tonbusquetsc11@gmail.com)
+
+# Sobre mí
+
+Estoy empezando mi camino en el mundo de la tecnología. Actualmente estoy haciendo la formación de AI Engineer en 4Geeks Academy.
 
 <!--
 **tonbusquetsc/tonbusquetsc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
