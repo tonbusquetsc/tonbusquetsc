@@ -1,4 +1,4 @@
-## # # 👋 Hola, soy Ton-Busquets
+## # # 👋 Hola, soy Ton Busquets
 
 [📧 Contáctame por email](mailto:tonbusquetsc11@gmail.com)
 
